@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+}
+
+#article-body {
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+#pattern {
+    background-color: #4ba1ff;
+    height: 100px;
+    background-image: url(./img/pattern.png);
+    background-size: contain;
+}
+
+.logo {
+    height: 30px;
+    margin-top: 60px;
+    margin-left: 50px;
+}
+
+.titolo {
+    margin-top: 15px;
+}
+
+.sottotitolo {
+    color: #a9a9a9;
+}
+
+#autore {
+    color: #96ceda;
+    display: inline;
+}
+
+.Tim-photos {
+    margin-top: 10px;
+}
+
+.yellow-mark {
+    background-color: yellow;
+}
+
+table {
+    border-spacing: 0;
+    text-align: left;
+}
+
+thead {
+    background-color: #22a8df;
+}
+
+.t-title {
+    width: 300px;
+}
+
+.colored-row {
+    background-color: #b2e3f2;
+}
+
+.monitor-img {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
